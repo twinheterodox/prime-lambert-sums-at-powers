@@ -1,5 +1,7 @@
 # Prime Lambert sums at powers of one base
 
+The maintained edition is in [lambert-series-and-recurrences/prime-lambert-sums-at-powers](https://github.com/twinheterodox/lambert-series-and-recurrences/tree/main/prime-lambert-sums-at-powers). [Read the paper](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/main/prime-lambert-sums-at-powers/output/pdf/prime-lambert-sums-at-powers.pdf) or open the collection for its source and verification files.
+
 twinheterodox<br>
 Prepared with Codex
 
